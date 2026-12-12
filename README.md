@@ -29,11 +29,6 @@ PS4- und PS5-Remote-Play für den PC, geschrieben in Rust mit chiaki-ng-Kern. Ko
 
 [![Zum Projekt](https://img.shields.io/badge/Remote_Play-zum_Projekt-22a6c9?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/Overtime09991/overlime)
 
-### 📋 Protokoll-Bot
-Ein älterer Discord-Bot zum Protokollieren von Nachrichten. Er wird nicht mehr gepflegt und läuft so nicht mehr. Der Code ist frei zum Weiterbauen.
-
-[![Zum Code](https://img.shields.io/badge/Protokoll_Bot-zum_Code-4b5563?style=for-the-badge&logo=discord&logoColor=white)](https://github.com/Overtime09991/Protokoll-bot)
-
 ---
 
 <div align="center">
